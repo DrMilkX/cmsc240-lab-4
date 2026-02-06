@@ -6,14 +6,14 @@ Text-based games have existed for over 50 years. Like chatbots, they rely heavil
 
 Your player will have to collect 4 items by navigating to 4 different areas and using items in their inventory. They will have to collect and use these items to reach a final location. Your player will type in commands in order to play and progress through the game. The game will display text descriptions to detail what's currently going on and how the player can make further progress.
 
-Your game can have any theme you'd like (as long as it's appropriate for a class environment.)
+Your game can have any theme you'd like (as long as it's appropriate for a class environment.) 
 
 ## Game Development Instructions
 
 Your game is required to have the following:
 
 ### 6 Commands
-These are commands the user types in to navigate and use items in the game. They should be the following -- exactly written:
+These are commands the user types in to navigate and use items in the game. They should be the following -- **EXACTLY** written:
 
 1. `get` -- Allows the player to pick up an item in the location
 2. `goto` -- Allows the player to change location
@@ -29,7 +29,7 @@ Your game can add more commands if you'd like, but they should be included in th
 ### 4 Locations
 The player must travel to 4 different locations in your game. They can be immediately accessible or blocked off until the player uses an item (e.g. player has to `get` a `skeleton key` item found elsewhere in order to `use skeleton key` in order to access the location of a `dungeon`.)
 
-At the beginning of each text description, you must show where the player is located in square brackets as `[LOCATION: x]` (i.e. `[LOCATION: DUNGEON]`, `[LOCATION: PARK]`, `[LOCATION: CASTLE]`).
+**At the beginning of each text description, you must show where the player is located in square brackets as `[LOCATION: x]` (i.e. `[LOCATION: DUNGEON]`, `[LOCATION: PARK]`, `[LOCATION: CASTLE]`).**
 
 You can have more than 4 locations in your game, but the `show map` command must all possible locations. If a player needs to access a location by going to another location first, (e.g. need to be in the `street` location in order to access the `apartment`) display the inner location as an indent in the `map`. 
 
@@ -52,6 +52,8 @@ When the user types the `show inventory` command, it should display all of the i
 
 Once they collect the required 4 items, the player needs to `use` a specific item in 1 of the 4 locations in order to win the game. Display a `[YOU WIN!]` message (this can be after a text description but must be at the **very end** of the program.) They must have ALL 4 ITEMS before they can use this item in the location. The other items can be `use`d elsewhere to access different parts of the game -- but this is not required.
 
+
+
 ### Help Menu
 
 When the player types the `help` command, it should include every command possible to use at that moment in the game. This should include locations they can `goto`, items they can `use` or `get`. Print each command inside of square brackets each on a new line (e.g. [`get skeleton_key`]). 
@@ -64,7 +66,7 @@ Anytime the player moves location with `goto` or `use`s an item, the game must s
 
 ### Invalid Command Check
 
-If the player types in an invalid command (one not listed in the `help` command output), then the game must return a message exactly as `[INVALID COMMAND]`. 
+If the player types in an invalid command (one not listed in the `help` command output), then the game must return a message EXACTLY as `[INVALID COMMAND]`. 
 
 ## Code Requirements
 
@@ -96,7 +98,7 @@ You can create additional targets as needed for the files and build targets in y
 
 ## README.md
 
-Make a README.md file that includes your name, the date, and a brief program description with the theme of the game. One section of the README should contain a list all of the items in your game (and if there are more than 4 -- explicitly state which 4 are needed to win the game.) Another section should list all of the locations in the game. A final section should be a walkthrough of how to play and win the game. It should be a numbered list of directions on what to do written in plain English -- NO CODE OR COMMANDS ALLOWED HERE.
+Make a README.md file that includes your name, the date, and a brief program description with the theme of the game. One section of the README should contain a list all of the items in your game (and if there are more than 4 -- explicitly state which 4 are needed to win the game.) Another section should list all of the locations in the game. A final section should be a walkthrough of how to play and win the game. It should be a *numbered* list of directions on what to do written in plain English -- NO CODE OR COMMANDS ALLOWED HERE.
 
 ## Rules
 
@@ -106,6 +108,8 @@ Make a README.md file that includes your name, the date, and a brief program des
 
 - You are allowed to create as many files as you want for your game, but the final game should be played as an executable program
 - The 6 required commands must be spelled **EXACTLY** as they are listed in the instructions. The items and locations can be anything you like, but must be consistent in spelling and functional when appropriate.
+- You MUST have the [YOU WIN!] message display at the end of the game
+- It's recommended that the solution or number of commands needed to win the game should be less than 50 steps but more than 10 steps.
 
 
 ## Example Game [NYC TRIP]
